@@ -1,0 +1,37 @@
+#######################################
+# Syntax Coloring Map for MeshLink
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+MeshLink	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+send	KEYWORD2
+sendText	KEYWORD2
+sendByte	KEYWORD2
+receive	KEYWORD2
+from	KEYWORD2
+to	KEYWORD2
+type	KEYWORD2
+length	KEYWORD2
+payload	KEYWORD2
+id	KEYWORD2
+crc8	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+MESHLINK_BROADCAST	LITERAL1
+MESHLINK_MAX_PAYLOAD	LITERAL1
+MESH_MSG_SENSOR	LITERAL1
+MESH_MSG_COMMAND	LITERAL1
+MESH_MSG_ACK	LITERAL1
+MESH_MSG_TEXT	LITERAL1
